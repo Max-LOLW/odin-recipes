@@ -1,9 +1,28 @@
-* {
-    box-sizing:border-box;
-    margin: 0;
-    padding: 0px;
-}
-
 html {
     background-color: #B4B4B8;
+}
+
+h1 {
+    margin: 1rem;
+    text-align: center;
+}
+
+span {
+    padding: 0 1rem;
+}
+
+.indexDiv {
+    text-align: center;
+}
+
+.indexLi {
+    display: inline-block;
+    margin: 1rem;
+    padding: 1rem;
+}
+
+.indexA {
+    padding: 0.5rem;
+    text-decoration: none;
+
 }
